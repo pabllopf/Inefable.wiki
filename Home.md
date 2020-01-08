@@ -1,11 +1,9 @@
 ![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/Home/TopBanner.png)
 
 
-## Style Pixel Art
-### Trying to get a unique world.
+### Style Pixel Art
 
-## Random dungeon generation system.
-### No game will be the same.
+### Random Dungeon Generation System
 
-###  Available for multiple platforms.
+###  Available for multiple platforms
 ![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/Home/Platforms.png)
