@@ -4,6 +4,6 @@
 
 * [View Log](https://github.com/pabllopf/Game-Inefable/wiki)
 
-## **Versions**
+### **Versions**
 
-[0.01 Alpha](https://github.com/pabllopf/Game-Inefable/wiki)
+- [0.01 Alpha](https://github.com/pabllopf/Game-Inefable/wiki)
