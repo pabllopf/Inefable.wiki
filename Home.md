@@ -7,5 +7,3 @@
 
 ## Random dungeon generation system.
 ### No game will be the same.
-
-## Made by one person!
