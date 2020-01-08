@@ -1,4 +1,4 @@
-# **Wiki**
+# **Inefable Wiki**
 [Home](https://github.com/pabllopf/Game-Inefable/wiki)
 
 ## **New Features**
