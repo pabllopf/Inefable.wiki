@@ -1,4 +1,4 @@
-![](https://github.com/pabllopf/Game-Inefable/blob/master/SocialMedia/RepositorySocialMediaPreview.png)
+![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/Home/TopBanner.png)
 
 ## Available for multiple platforms.
 
