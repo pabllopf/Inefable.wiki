@@ -1,7 +1,7 @@
 # **Wiki**
+[Home](https://github.com/pabllopf/Game-Inefable/wiki)
 
 ## **New Features**
-
 * [View Log](https://github.com/pabllopf/Game-Inefable/wiki/NewFeatures-Log)
 
 ### **Versions**
