@@ -1,4 +1,4 @@
-# **Inefable Wiki**
+# **Wiki**
 [Home](https://github.com/pabllopf/Game-Inefable/wiki)
 
 ### **Download**
