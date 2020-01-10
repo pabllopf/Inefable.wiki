@@ -9,7 +9,7 @@ Try to improve and be the best hero. But remember that you only have one life to
 Explore and get little companions to help your cause.
 
 ### Style Pixel Art
-Immerse yourself in a fantasy world full of action and many secrets to discover.
+> Immerse yourself in a fantasy world full of action and many secrets to discover.
 
 ### Random Dungeon Generation System
 No game will be the same as the previous one with our totally random dungeon generation system.
