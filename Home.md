@@ -4,6 +4,8 @@
 
 ## Game Trailer
 
+## Adicional Information
+
 ### Become the hero who needs this world
 > Try to improve and be the best hero. But remember that you only have one life to get it.
 
