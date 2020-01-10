@@ -3,7 +3,7 @@
 > What is Inefable?    
 > Game Trailer    
 > Adicional Information    
->> Become a hero.    
->> Pixel Art    
+>> * Become a hero.    
+>> * Pixel Art    
 ## [Download](https://github.com/pabllopf/Game-Inefable/wiki/Download)
 ## [Versions](https://github.com/pabllopf/Game-Inefable/wiki/LastUpdate)
