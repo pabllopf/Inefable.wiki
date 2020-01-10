@@ -1,9 +1,4 @@
-### **Wiki**
-***
-
-
-### Inefable
-
+# **Wiki**
 Pixel Art    
 **Examples**    
 ## [Download](https://github.com/pabllopf/Game-Inefable/wiki/Download)
