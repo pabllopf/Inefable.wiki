@@ -4,4 +4,6 @@
 2. [Ramdom Dungeons](https://github.com/pabllopf/Game-Inefable/wiki/Ramdom-Dungeons) 
 2. [Multiple Platforms](https://github.com/pabllopf/Game-Inefable/wiki/Multiple-Platforms)
 ## [Download](https://github.com/pabllopf/Game-Inefable/wiki/Download)
+* [Itch.io](https://pabllopf.itch.io/inefable)
+* [Amazon App Store](https://www.amazon.es/dp/B083S1NH41/ref=sr_1_1?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=inefable&qid=1578914249&s=mobile-apps&sr=1-1)
 ## [Versions](https://github.com/pabllopf/Game-Inefable/wiki/Versions)
