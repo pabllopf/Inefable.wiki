@@ -1,6 +1,6 @@
 ## Ideas
-Thanks to Samuel for giving me some ideas.  [Samuel Bernal Santamaria](https://www.instagram.com/elchef_samuel).    
-Thanks to Raúl for giving me some ideas.  [RaulLozanoPonce](https://github.com/RaulLozanoPonce).    
+Thanks to Samuel [Samuel Bernal Santamaria](https://www.instagram.com/elchef_samuel).    
+Thanks to Raúl [RaulLozanoPonce](https://github.com/RaulLozanoPonce).    
 
 ## Drawings
 
