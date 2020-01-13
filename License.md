@@ -4,4 +4,4 @@
 ![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/License/LicenseLimits.png)    
 
 
-![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/ReadMore/ReadMore.png)(https://github.com/pabllopf/Game-Inefable/blob/master/LICENSE)
+[![](https://github.com/pabllopf/Game-Inefable/blob/master/Wiki/ReadMore/ReadMore.png)](https://github.com/pabllopf/Game-Inefable/blob/master/LICENSE)
