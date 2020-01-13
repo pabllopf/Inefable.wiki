@@ -1,5 +1,5 @@
 # **Wiki**
-## [Home](https://github.com/pabllopf/Game-Inefable/wiki) 
+## [Inefable](https://github.com/pabllopf/Game-Inefable/wiki) 
 1. [Pixel Art](https://github.com/pabllopf/Game-Inefable/wiki/Pixel-Art) 
 2. [Ramdom Dungeons](https://github.com/pabllopf/Game-Inefable/wiki/Ramdom-Dungeons) 
 3. [Multiple Platforms](https://github.com/pabllopf/Game-Inefable/wiki/Multiple-Platforms)
