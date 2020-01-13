@@ -1,1 +1,7 @@
-## Acknowledgments
+## Ideas
+
+## Drawings
+
+## Music
+
+## YouTubers
