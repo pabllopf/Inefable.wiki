@@ -1,7 +1,7 @@
 # **Wiki**
 [Español](https://github.com/pabllopf/Game-Inefable/wiki/spanish-wiki)
-[English](https://github.com/pabllopf/Game-Inefable/wiki/english-wiki)
-[Francai](https://github.com/pabllopf/Game-Inefable/wiki/frances-wiki)
+| [English](https://github.com/pabllopf/Game-Inefable/wiki/english-wiki)
+| [Francai](https://github.com/pabllopf/Game-Inefable/wiki/frances-wiki)
 
 ## [Inefable](https://github.com/pabllopf/Game-Inefable/wiki) 
 1. [Pixel Art](https://github.com/pabllopf/Game-Inefable/wiki/Pixel-Art) 
