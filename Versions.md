@@ -1,4 +1,4 @@
-## 0.01 Alpha
+## Alpha 0.01
 ### Player
 - [x] Health.
 - [x] Inventory.
