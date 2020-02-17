@@ -1,4 +1,4 @@
-## [Inefable](https://github.com/pabllopf/Game-Inefable/wiki) 
+## **Inefable**
 ### [Download](https://github.com/pabllopf/Game-Inefable/wiki/Download)
 ### [Author](https://github.com/pabllopf/Game-Inefable/wiki/Author)
 ### [License](https://github.com/pabllopf/Game-Inefable/wiki/License)
