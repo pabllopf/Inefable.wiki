@@ -1,6 +1,3 @@
-## 0.02 Alpha
-### New Multiplayer
-
 ## 0.01 Alpha
 ### Player
 - [x] Health.
